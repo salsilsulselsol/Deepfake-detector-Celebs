@@ -1,0 +1,13 @@
+# Deepfake detection (DNN / BiLSTM / Transformer on Celeb-DF v2)
+torch>=2.2
+torchvision>=0.17
+facenet-pytorch>=2.5
+kagglehub>=0.3
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+matplotlib>=3.8
+seaborn>=0.13
+tqdm>=4.66
+opencv-python>=4.9
+yt-dlp>=2024.10.7

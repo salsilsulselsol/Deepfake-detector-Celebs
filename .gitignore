@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+kaggle.json
+
+# Model checkpoints & cached features (large, regenerate via notebooks)
+*.pth
+*.pt
+features_data_cropped/
+raw_data/
+/content/
+
+# OS
+.DS_Store
+Thumbs.db
